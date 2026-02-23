@@ -1,0 +1,57 @@
+[
+  {
+    "user": "@_janerolfson_",
+    "userFollowers": [
+      "@bob_smith__"
+    ],
+    "numberOfFollowers": 1,
+    "mustBeFriends": [
+      "@john_doe"
+    ]
+  },
+  {
+    "user": "@bob_smith__",
+    "userFollowers": [
+      "@john_doe"
+    ],
+    "numberOfFollowers": 1,
+    "mustBeFriends": [
+      "@_janerolfson_"
+    ]
+  },
+  {
+    "user": "@charlie_http",
+    "userFollowers": [
+      "@iamalicej"
+    ],
+    "numberOfFollowers": 1,
+    "mustBeFriends": [
+      "@john_doe",
+      "@_janerolfson_",
+      "@bob_smith__"
+    ]
+  },
+  {
+    "user": "@iamalicej",
+    "userFollowers": [
+      "@john_doe",
+      "@_janerolfson_",
+      "@bob_smith__"
+    ],
+    "numberOfFollowers": 3,
+    "mustBeFriends": [
+
+    ]
+  },
+  {
+    "user": "@john_doe",
+    "userFollowers": [
+      "@_janerolfson_",
+      "@bob_smith__"
+    ],
+    "numberOfFollowers": 2,
+    "mustBeFriends": [
+
+    ]
+  }
+]

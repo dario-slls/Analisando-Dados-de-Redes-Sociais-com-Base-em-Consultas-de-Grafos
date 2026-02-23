@@ -1,0 +1,50 @@
+[
+  {
+    "artistId": 1,
+    "artistAt": "@taylorswift",
+    "artistName": "Taylor Swift",
+    "popularity": 2
+  },
+  {
+    "artistId": 2,
+    "artistAt": "@theweeknd",
+    "artistName": "Abel",
+    "popularity": 2
+  },
+  {
+    "artistId": 4,
+    "artistAt": "@leonardodicaprio",
+    "artistName": "Leonardo DiCaprio",
+    "popularity": 2
+  },
+  {
+    "artistId": 3,
+    "artistAt": "@annehathaway",
+    "artistName": "Anne Hathaway",
+    "popularity": 1
+  },
+  {
+    "artistId": 5,
+    "artistAt": "@sabrinacarpenter",
+    "artistName": "Sabrina Carpenter",
+    "popularity": 1
+  },
+  {
+    "artistId": 6,
+    "artistAt": "@lilbieber",
+    "artistName": "Justin Bieber",
+    "popularity": 1
+  },
+  {
+    "artistId": 7,
+    "artistAt": "@natalieportman",
+    "artistName": "Natalie Portman",
+    "popularity": 1
+  },
+  {
+    "artistId": 8,
+    "artistAt": "@ana_d_armas",
+    "artistName": "ANA DE ARMAS",
+    "popularity": 1
+  }
+]

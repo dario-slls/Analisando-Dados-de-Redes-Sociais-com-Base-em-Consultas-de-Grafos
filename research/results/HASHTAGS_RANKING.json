@@ -1,0 +1,42 @@
+[
+  {
+    "tagId": 1,
+    "hashtag": "#movielovers",
+    "popularity": 2
+  },
+  {
+    "tagId": 2,
+    "hashtag": "#taylorlovers",
+    "popularity": 2
+  },
+  {
+    "tagId": 4,
+    "hashtag": "#annihilation",
+    "popularity": 2
+  },
+  {
+    "tagId": 5,
+    "hashtag": "#thedevilwearsprada",
+    "popularity": 2
+  },
+  {
+    "tagId": 3,
+    "hashtag": "#new",
+    "popularity": 1
+  },
+  {
+    "tagId": 6,
+    "hashtag": "#folklore",
+    "popularity": 1
+  },
+  {
+    "tagId": 7,
+    "hashtag": "#fashion",
+    "popularity": 1
+  },
+  {
+    "tagId": 8,
+    "hashtag": "#onebattleafteranother",
+    "popularity": 1
+  }
+]
